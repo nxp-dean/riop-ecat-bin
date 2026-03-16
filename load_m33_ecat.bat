@@ -54,7 +54,7 @@ FOR /F %mode_com_text_pat% %%p in ('MODE ^| FINDSTR /I /C:%mode_com_text%') do (
 
         REM Check if the flashloader is loaded
         FOR /F %bl_ver_text_pat% %%b in ('FINDSTR /I /C:%bl_ver_text% tmp') do (
-            ECHO Bootloader version: %%b.
+            ECHO. & ECHO Bootloader version: %%b.
             IF %%b EQU %fl_ver% (
                 ECHO. & ECHO Found flashloader.
             ) ELSE (
